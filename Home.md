@@ -1,4 +1,5 @@
 Welcome to the interfacing-AWS-IoT wiki!
+
 This wiki contains the instruction and links for using Mongoose OS with ESP8266 with AWS IoT
 
 # Mongoose OS
@@ -14,4 +15,11 @@ An open source operating system for hardware that support javascript. It follows
 * Supports Over the Air(OTA) firmware update
 
 For further information on Mongoose OS is available in following [link](https://mongoose-os.com/)
+
+# Mongoose OS components
+* mos tool - device management and firmware building
+* build toolchain - Docker image for building a mongoose OS app (normally happens in cloud unless specified otherwise)
+* ready-to-use apps and libraries
+
+
 
