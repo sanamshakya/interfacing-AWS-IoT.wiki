@@ -6,5 +6,11 @@ This is a project to send DHT data to AWS-IOT. It publishes data to a thing shad
 ## Steps:
  1. Login to IoT dashboard available in following [link](http://ec2-13-229-107-106.ap-southeast-1.compute.amazonaws.com/login) with the provided user id and password
  2. Create a thing in the dashboard 
+ 3. Create devices under thing as:
+     a. Temperature, double
+     b. Humidity, double
+     c. LED, boolean, actuator
+
+
 
 
