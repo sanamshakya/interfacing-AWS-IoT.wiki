@@ -21,5 +21,12 @@ For further information on Mongoose OS is available in following [link](https://
 * build toolchain - Docker image for building a mongoose OS app (normally happens in cloud unless specified otherwise)
 * ready-to-use apps and libraries
 
+# Getting started with Mongoose OS
+* Hardware required: ESP8266
+* Software reauired: mos tool
+
+# Installing mos tool
+Follow instruction in given link to install mos tool
+ https://mongoose-os.com/software.html
 
 
