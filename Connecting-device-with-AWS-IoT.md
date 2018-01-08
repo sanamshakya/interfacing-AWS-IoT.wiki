@@ -12,8 +12,12 @@ This is a project to send DHT data to AWS-IOT. It publishes data to a thing shad
      * LED, boolean, actuator
 [[/img/adding_device.png|adding devices]]
  4. Download certificates and keep them in a separate folder
- 5. In terminal, go to *interfacing-AWS-IoT/esp/mongoose/aws-dht-js* folder
- 6. 
+ 5. View the thing properties by clicking GENERATE CLIENT button in dashboard. 
+[[/img/Thing_properties.png]]
+Note the clientID and deviceXX.XX in the pop-up
+ 6. In expolorer, go to *interfacing-AWS-IoT/esp/mongoose/aws-dht-js* folder
+ 7. Copy downloaded files: certificate.crt.pem, private.key.pem, public.key.pem in aws-dht-js folder
+ 8. 
 
 
 
