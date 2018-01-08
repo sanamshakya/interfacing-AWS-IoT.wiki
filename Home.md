@@ -50,8 +50,12 @@ In terminal, in the demo-js app directory run following command to build the app
 This will trigger a remote build process and create a new *build* folder with the fs(filesystem) and fw(firware) required for the app.
 
 *Command for flashing the code
-`mos flash` 
 
+`sudo mos flash` 
+
+In Linux, for flashing the firmware mos tool uses *ttyUSB0* serial port of the system. To change the default serial port specify the value manually with *--port* flag.
+
+`sudo mos flash --port /dev/ttyUSB1`
 
 
 
