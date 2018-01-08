@@ -32,7 +32,7 @@ Follow instruction in given link to install mos tool
 # Running the demo-js app
 
 ## Getting the demo-js app
-In the terminal goto the *interfacing-AWS-IoT/esp/mongoose/demo-js* which contains the demo-js app
+In terminal goto *interfacing-AWS-IoT/esp/mongoose/demo-js* directory which contains code and configuration file for app
 
 ## Mongoose OS app structure
 * mos.yml
