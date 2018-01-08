@@ -1,0 +1,10 @@
+# A Mongoose OS app that sends DHT sensor data to AWS-IOT
+
+## Overview
+This is a project to send DHT data to AWS-IOT. It publishes data to a thing shadow in AWS-IOT. It also has a handler to turn on or off the on-board ESP8266 LED.
+
+## Steps:
+ 1. Login to IoT dashboard available in following [link](http://ec2-13-229-107-106.ap-southeast-1.compute.amazonaws.com/login) with the provided user id and password
+ 2. Create a thing in the dashboard 
+
+
