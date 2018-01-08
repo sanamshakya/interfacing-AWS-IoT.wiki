@@ -38,8 +38,14 @@ In the terminal goto the *interfacing-AWS-IoT/esp/mongoose/demo-js* which contai
 
 ## Mongoose OS app structure
 * mos.yml
-* fs/init.js //if app is developed using JavaScript
-* src/main.c //if app is developed using C
+* fs/init.js *//if app is developed using JavaScript*
+* src/main.c *//if app is developed using C*
+
+## Using mos tool
+* Command for building app
+In terminal, in the demo-js app directory run following command to build the app
+
+`mos build --arch=esp8266` 
 
 
 
