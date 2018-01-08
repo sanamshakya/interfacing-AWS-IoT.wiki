@@ -1,6 +1,8 @@
 Welcome to the interfacing-AWS-IoT wiki!
 
-This wiki contains the instruction and links for using Mongoose OS with ESP8266 with AWS IoT
+This wiki contains the instruction and links for using Mongoose OS with ESP8266 with AWS IoT.
+
+First of all Clone or download the github [repo](https://github.com/sanamshakya/interfacing-AWS-IoT) before going through further instructions. All the required codes for workshop are available in the above repo.
 
 # Mongoose OS
 An open source operating system for hardware that support javascript. It follows event-driven architecture of javascript with a non-blocking I/O model.
@@ -28,5 +30,20 @@ For further information on Mongoose OS is available in following [link](https://
 # Installing mos tool
 Follow instruction in given link to install mos tool
  https://mongoose-os.com/software.html
+
+# Running the demo-js app
+
+## Getting the demo-js app
+In the terminal goto the *interfacing-AWS-IoT/esp/mongoose/demo-js* which contains the demo-js app
+
+## Mongoose OS app structure
+* mos.yml
+* fs/init.js //if app is developed using JavaScript
+* src/main.c //if app is developed using C
+
+
+
+
+
 
 
