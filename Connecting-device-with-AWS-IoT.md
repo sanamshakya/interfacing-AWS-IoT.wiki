@@ -19,8 +19,19 @@ Note the clientID and deviceXX.XX in the pop-up. In later instruction these will
  7. Copy downloaded files: certificate.crt.pem, private.key.pem, public.key.pem in aws-dht-js/fs folder
  8. Edit conf1.json file present in aws-dht-js/fs by replacing "???" with the required values according to thing settings found in step 5.
  9. Now edit the init.js file by replacing "??.??" with the required values as found in step 5.
- 10. In teminal go to awa-dht-js folder to build and flash the app
- 11. Go to dashboard, check if values are updated and control the led 
+ 10. Connect the DHT sensor by connecting:
+      + -> 3.3V
+  
+      out -> GPIO5
+
+     - -> GND
+
+Refer diagram below for pinout of ESP8266 NodeMCU DevKit
+
+[[img/nodemcu_pins.png]]
+ 
+ 11. In terminal go to awa-dht-js folder to build and flash the app
+ 12. Go to dashboard, check if values are updated and control the led 
 
 
 
