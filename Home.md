@@ -63,7 +63,7 @@ In Linux, for flashing the firmware mos tool uses *ttyUSB0* serial port of the s
 * mos console *//for viewing the console log of running app for debugging*
 * mos ls *//list the filesystem in the device*
 * mos config-get *//list the configuration setting for all peripherals and app*
-* mos config-set <config tag = value> *//for changing the value in the configuration file*
+* mos config-set \<config tag = value\> *//for changing the value in the configuration file*
 
 
 
