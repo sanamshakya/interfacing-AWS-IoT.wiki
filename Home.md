@@ -47,6 +47,11 @@ In terminal, in the demo-js app directory run following command to build the app
 
 `mos build --arch=esp8266` 
 
+This will trigger a remote build process and create a new *build* folder with the fs(filesystem) and fw(firware) required for the app.
+
+*Command for flashing the code
+`mos flash` 
+
 
 
 
