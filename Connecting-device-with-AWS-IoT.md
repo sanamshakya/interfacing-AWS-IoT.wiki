@@ -10,6 +10,7 @@ This is a project to send DHT data to AWS-IOT. It publishes data to a thing shad
      * Temperature, double
      * Humidity, double
      * LED, boolean, actuator
+
  4. Download certificates and keep them in a separate folder
 
 
