@@ -20,11 +20,11 @@ Note the clientID and deviceXX.XX in the pop-up. In later instruction these will
  8. Edit conf1.json file present in aws-dht-js/fs by replacing "???" with the required values according to thing settings found in step 5.
  9. Now edit the init.js file by replacing "??.??" with the required values as found in step 5.
  10. Connect the DHT sensor by connecting:
-      + -> 3.3V
+      \+ -> 3.3V
   
       out -> GPIO5
 
-     - -> GND
+     \- -> GND
 
 Refer diagram below for pinout of ESP8266 NodeMCU DevKit
 
