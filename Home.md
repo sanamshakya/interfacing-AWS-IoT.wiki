@@ -59,7 +59,7 @@ In Linux, for flashing the firmware mos tool uses *ttyUSB0* serial port of the s
 
 ## More mos commands 
 * mos --help *//for help on use of various mos commands*
-* mos wifi <Wifi SSID> <Wifi Password> *//for setting the wifi connection with access point*
+* mos wifi \<Wifi SSID\> \<Wifi Password\> *//for setting the wifi connection with access point*
 * mos console *//for viewing the console log of running app for debugging*
 * mos ls *//list the filesystem in the device*
 * mos config-get *//list the configuration setting for all peripherals and app*
