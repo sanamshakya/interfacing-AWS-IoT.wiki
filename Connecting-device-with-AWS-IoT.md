@@ -22,9 +22,9 @@ Note the clientID and deviceXX.XX in the pop-up. In later instruction these will
  10. Connect the DHT sensor by connecting:
 
   DHT pins | ESP8266 Dev Kit pins
- ----------|-----------------------      
-         \+| 3.3V
-        out| GPIO5
+ --------- | ----------------------      
+        \+ | 3.3V
+       out | GPIO5
         \- | GND
 
 Refer diagram below for pinout of ESP8266 NodeMCU DevKit
