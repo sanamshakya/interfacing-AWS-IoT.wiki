@@ -13,3 +13,5 @@ An open source operating system for hardware that support javascript. It follows
 * Write firmware in Javascript or in C
 * Supports Over the Air(OTA) firmware update
 
+For further information on Mongoose OS is available in following [link](https://mongoose-os.com/)
+
