@@ -23,9 +23,9 @@ Note the clientID and deviceXX.XX in the pop-up. In later instruction these will
 
   DHT pins | ESP8266 Dev Kit pins
  --------- | ----------------------      
-        \+ | 3.3V
+        + | 3.3V
        out | GPIO5
-        \- | GND
+        - | GND
 
 Refer diagram below for pinout of ESP8266 NodeMCU DevKit
 
