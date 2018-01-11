@@ -46,10 +46,12 @@ In terminal, in *demo-js* app directory, run following command to build the app
 
 `mos build --arch=esp8266` 
 
-This will trigger a remote build process and create a new *build* folder with the fs(filesystem) and fw(firware) folders required for the app.
+This will trigger a remote build process and create a new *build* folder with the fs(filesystem) and fw(firmware) folders required for the app.
 
-* Command for flashing the code
+* Flashing the firmware and filesystem
+Connect ESP/NodeMCU to USB port with the provided cable. New serial device will be detected in host system, generally as */dev/ttyUSB0*
 
+Command for flashing
 `sudo mos flash` 
 
 In Linux, for flashing the firmware mos tool uses *ttyUSB0* serial port of the system. To change the default serial port specify the value manually with *--port* flag.
