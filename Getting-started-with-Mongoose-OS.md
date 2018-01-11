@@ -49,12 +49,13 @@ In terminal, in *demo-js* app directory, run following command to build the app
 This will trigger a remote build process and create a new *build* folder with the fs(filesystem) and fw(firmware) folders required for the app.
 
 * Flashing the firmware and filesystem
-Connect ESP/NodeMCU to USB port with the provided cable. New serial device will be detected in host system, generally as */dev/ttyUSB0*
+Connect ESP/NodeMCU to USB port with the provided cable. New serial device will be detected in host system, generally as */dev/ttyUSB0*. To flash the code type following command in the terminal.
 
-Command for flashing
 `sudo mos flash` 
 
-In Linux, for flashing the firmware mos tool uses *ttyUSB0* serial port of the system. To change the default serial port specify the value manually with *--port* flag.
+In Linux, for flashing the firmware mos tool uses *ttyUSB0* serial port of the system. 
+To see the available serial ports in host system, you can use `ls /dev/ttyUSB*` command.
+If device is detected other than ttyUSB0, change the default serial port by specifying the value manually with *--port* flag. 
 
 `sudo mos flash --port /dev/ttyUSB1`
 
