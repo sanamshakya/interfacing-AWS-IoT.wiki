@@ -1,10 +1,13 @@
 Welcome to the interfacing-AWS-IoT wiki!
 
-This wiki contains the instruction and links for using Mongoose OS with ESP8266 device. 
+This wiki is meant to provide you with instructions and links to connect your device to [Eyantra IoT Platform](http://iot.e-yantra.com). The platform is backed by "AWS IoT". So essentially you are connecting your devices to AWS IoT and publishing messages to AWS IoT Device Shadow service. 
 
-Clone or download the github [repo](https://github.com/sanamshakya/interfacing-AWS-IoT) before going through further instructions. All the required codes for workshop are available in the above repo.
+The wiki currently covers how to connect devices like ESP8266 and Raspberry Pi. We will use ESP8266 with Mongoose OS to connect. Mongoose OS also supports other devices and so the same instructions are also valid to those devices. 
+
+Clone or download the github [repo](https://github.com/sanamshakya/interfacing-AWS-IoT) before going through further instructions. All the required codes are available in the above repo.
 
 Follow instructions in following pages to setup build environment and running apps in device:
 1. [Getting Started with Mongoose OS](https://github.com/sanamshakya/interfacing-AWS-IoT/wiki/Getting-started-with-Mongoose-OS)
 2. [Connecting device with AWS IoT](https://github.com/sanamshakya/interfacing-AWS-IoT/wiki/Connecting-device-with-AWS-IoT)
+3. [Connecting and publishing data to AWS IoT with Raspberry Pi](https://github.com/sanamshakya)
 
