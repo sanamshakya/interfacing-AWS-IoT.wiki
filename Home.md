@@ -10,6 +10,6 @@ Clone or download this [repo](https://github.com/sanamshakya/interfacing-AWS-IoT
 
 Follow instructions in following links to setup build environment and run app on devices. For **ESP8266** setup follow links 1 (if using Mongoose OS) and 2. For **Raspberry Pi** setup you only need link 3:
 1. [Getting Started with Mongoose OS](https://github.com/sanamshakya/interfacing-AWS-IoT/wiki/Getting-started-with-Mongoose-OS)
-2. [Connecting and publishing data to AWS IoT with ESP8266](https://github.com/sanamshakya/interfacing-AWS-IoT/wiki/Connecting-device-with-AWS-IoT)
+2. [Connecting and publishing data to AWS IoT with ESP8266](https://github.com/sanamshakya/interfacing-AWS-IoT/wiki/Connecting-ESP8266-with-AWS-IoT)
 3. [Connecting and publishing data to AWS IoT with Raspberry Pi](https://github.com/sanamshakya/interfacing-AWS-IoT/wiki/Connecting-Raspberry-Pi-with-AWS-IoT)
 
